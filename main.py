@@ -17,7 +17,7 @@ def main():
     logger.info("Starting Retail Demand Forecasting Pipeline")# Step 1: Preprocess data
     df = preprocess_run() # MUST return a DataFrame
     #print("Data preprocessing completed")
-    logger.info("Data preprocessing completed")
+    logger.info("Data loading & preprocessing completed")
     # Step 2: Feature engineering
     df = add_features(df) # MUST return df with new features
     #print("Feature engineering completed")
